@@ -4,7 +4,7 @@ I look for gaps between what scientific software, datasets, and benchmarks claim
 
 ## Selected contributions
 
-- **Concepticon** — Corrected a concept relation whose target ID pointed to HOW instead of MISTAKE ([#1561](https://github.com/concepticon/concepticon-data/pull/1561)). At the maintainer's invitation, added an ID–gloss consistency check to pyconcepticon to detect this class of error automatically ([#51](https://github.com/concepticon/pyconcepticon/pull/51)). Both merged.
+- **Concepticon** — Corrected a concept relation whose target ID pointed to HOW instead of MISTAKE ([#1561](https://github.com/concepticon/concepticon-data/pull/1561)). Proposed and, with the maintainer's encouragement, added an ID–gloss consistency check to pyconcepticon to detect this class of error automatically ([#51](https://github.com/concepticon/pyconcepticon/pull/51)). Both merged.
 
 - **IEANTN** (Explicit Analytic Number Theory Network) — Designated an existing Lean-verified proof contributed by another author as the justification for a conclusion that had rested on a numerical computation ([#321](https://github.com/teorth/IEANTN/pull/321)). Merged.
 
